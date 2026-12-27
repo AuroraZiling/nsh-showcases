@@ -1,0 +1,13 @@
+{
+  "id": "nsh-reel",
+  "name": "nsh-reel",
+  "author": "Sylinko",
+  "description": "Record Native Shell animations on Windows with TypeScript. Check for stalls and compare builds in a side-by-side MP4 or GIF synced to the same button press.",
+  "category": "tool",
+  "platforms": [
+    "Windows"
+  ],
+  "source": "https://github.com/Sylinko/nsh-reel",
+  "website": null,
+  "publishedAt": "2026-12-27T00:00:00Z"
+}
