@@ -4,8 +4,16 @@
   "author": "native-shell",
   "description": "An nshm: install with nsh add nsh-opendal. Cloud and object storage for Native Shell apps, powered by Apache OpenDAL: read, write, stream and list files on S3, Cloudflare R2, Aliyun OSS, WebDAV, Dropbox, OneDrive and more, with one API in Rust and TSX.",
   "category": "library",
-  "platforms": ["iOS", "Android", "macOS", "Windows", "Linux"],
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
   "source": "https://github.com/native-shell/nsh-opendal",
   "website": null,
-  "publishedAt": "2026-12-28T00:00:00Z"
+  "publishedAt": "2026-12-28T00:00:00Z",
+  "stars": 14,
+  "starsUpdatedAt": "2026-12-28T07:24:32.234Z"
 }
