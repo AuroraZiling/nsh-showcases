@@ -4,8 +4,17 @@
   "author": "phk-mvn",
   "description": "Comprehensive HEX conversion toolkit for TSX and Pure Rust: bytes, literals, UTF-8/16/32, Base32/58/64/85, IEEE-754 floats, varints, bitwise ops, colors, UUID/MAC/IP, hexdump, and CRC checksums.",
   "category": "library",
-  "platforms": ["iOS", "Android", "macOS", "Windows", "Linux", "Web"],
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
   "source": "https://github.com/phk-mvn/nsh-hex-converter",
   "website": "https://crates.io/crates/nsh-hex-converter",
-  "publishedAt": "2026-12-30T00:00:00Z"
+  "publishedAt": "2026-12-30T00:00:00Z",
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-30T16:38:56.471Z"
 }
