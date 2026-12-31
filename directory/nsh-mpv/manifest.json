@@ -1,0 +1,15 @@
+{
+  "id": "nsh-mpv",
+  "name": "nsh-mpv",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-mpv. Plays media through the libmpv installed on the system, with track and chapter selection. Reads media metadata and cover art, and parses, converts and shifts SRT, WebVTT and ASS subtitles, without libmpv.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libmpv-rs",
+  "website": null,
+  "publishedAt": "2026-12-30T00:00:00Z"
+}
