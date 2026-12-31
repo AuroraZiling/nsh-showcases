@@ -1,0 +1,17 @@
+{
+  "id": "nsh-passkey",
+  "name": "nsh-passkey",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-passkey. Creates and verifies WebAuthn passkeys in pure Rust, with a software authenticator. It does not use the passkeys of the system: an app registers a backend of its own in Rust for them.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libpasskey",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
